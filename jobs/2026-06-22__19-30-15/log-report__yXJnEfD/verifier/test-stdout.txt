@@ -1,0 +1,5 @@
+/tests/test.sh: line 2: set: pipefall: invalid option name
+  × No solution found when resolving tool dependencies:
+  ╰─▶ Because there is no version of pytest-json-ctrf==0.4.0 and you require
+      pytest-json-ctrf==0.4.0, we can conclude that your requirements are
+      unsatisfiable.
